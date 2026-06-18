@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocktail Generator</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Cockail Generator</h1>
+        
+        <% if(typeof error !== 'undefined'){ %>
+            <p><%= error %></p>
+            <%} %>
+
+        <form action="/cocktail" method="POST">
+            <button type="submit">
+                Get Random Cocktail
+            </button>
+        </form>
+
+    </div>
+</body>
+</html>
